@@ -8,50 +8,186 @@
     <title>Homepage | Department of Information and Communication Technologies</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
     <nav>
-        <ul>
-            <li><a href="#specialties">Спеціальності</a></li>
-            <li><a href="#science">Наука</a></li>
-            <li><a href="#news">Новини</a></li>
-            <li><a href="#contact">Контакти</a></li>
-        </ul>
+        <!--Ліва частина (лого)-->
+        <div style="display:inline-block; vertical-align: middle;">
+            <a href="#">
+                <img src="media/Logo.svg" alt="Логотип кафедри ІКТ" title="Кафедра ІКТ" height="50">
+            </a>
+        </div>
+        <!--Центральне меню-->
+        <div style="display:inline-block; vertical-align: middle; text-align:center; width:60%;">
+            <ul style="list-style:none; margin:0; padding:0;">
+                <li style="display:inline; margin:0 15px;"><a href="#specialties">Спеціальності</a></li>
+                <li style="display:inline; margin:0 15px;"><a href="#science">Наука</a></li>
+                <li style="display:inline; margin:0 15px;"><a href="#news">Новини</a></li>
+                <li style="display:inline; margin:0 15px;"><a href="#contact">Контакти</a></li>
+            </ul>
+        </div>
+        <!--Праворуч (пошук+зміна мови)-->
+        <div style="display:inline-block; vertical-align: middle; float:right;">
+            <a href="#">🔍Пошук</a>
+            <span> | </span>
+            <a href="#">UA / EN</a>
+        </div>
     </nav>
-    <h1>Створюй майбутнє. Тут і зараз!</h1>
-    <p>
-        Вибери не просто освіту - обери шлях до свого технологічного майбутнього!
-        Кафедра ІКТ ХАІ - це місце, де ідеї
-        стають реальністю, а знання відкривають двері до кар’єри мрії. Почни свій
-        шлях вже сьогодні!
-    </p>
-    <h2 id="specialties">Наші спеціальності</h2>
-    <p>
-        Ми спеціалізуємось на підготовці фахівців в області мережевих, програмних
-        та інформаційних технологій за двома
-        напрямками 172 - Електронні комунікації та радіотехніка і 126 -
-        Інформаційні системи та технології.
-    </p>
-    <h2>Якщо в числах</h2>
-    <h2 id="science">Наука та інновації</h2>
-    <p>Від аудиторії — до реального проєкту</p>
-    <p>
-        Наші студенти не просто вивчають теорію — вони беруть участь у реальних
-        проєктах, розробляють ІТ-рішення,
-        створюють стартапи та співпрацюють з компаніями-партнерами. На кафедрі
-        діють наукові гуртки, лабораторії та
-        ініціативи, де кожен може реалізувати себе ще під час навчання.
-        Дослідження, що перетворюються на продукт —
-        саме тут це можливо.
-    </p>
-    <h2>Нам довіряють</h2>
+
+    <!-- Блок баннера -->
+    <section id="banner" style="display:flex; align-items:center; justify-content:space-between; width:100%; padding:20px 0;">
+        <!--Ліва частина (заголовок і текст)-->
+        <div style="flex:1; text-align:left; padding-right:20px;">
+            <h1>Створюй майбутнє. Тут і зараз!</h1>
+            <p>
+                Вибери не просто освіту - обери шлях до свого технологічного майбутнього!
+                Кафедра ІКТ ХАІ - це місце, де ідеї
+                стають реальністю, а знання відкривають двері до кар’єри мрії. Почни свій
+                шлях вже сьогодні!
+            </p>
+            <button>Хочу поступити</button>
+        </div>
+        <!--Права частина (баннер)-->
+        <div style="flex:1; text-align:right;">
+            <img src="media/boy%202.png" alt="Банер кафедри ІКТ" title="Банер кафедри ІКТ" style="width:50%;">
+        </div>
+    </section>
+
+    <!-- Блок спеціальностей -->
+    <section id="specialties">
+        <h2 style="text-align:center;">Наші спеціальності</h2>
+            <p style="text-align:center; max-width:600px; margin: 0 auto;">
+                Ми спеціалізуємось на підготовці фахівців в області мережевих, програмних
+                та інформаційних технологій за двома
+                напрямками 172 - Електронні комунікації та радіотехніка і 126 -
+                Інформаційні системи та технології.
+            </p>
+            <div style="text-align:center; margin-top:20px;">
+                <button>
+                    <h3>126</h3>
+                    <p>"Інформаційні системи та технології"</p>
+                </button>
+                <button>
+                    <h3>172</h3>
+                    <p>"Електронні комунікації та радіотехніка"</p>
+                </button>
+            </div>
+    </section>
+
+    <!-- Блок "якщо в числах" -->
+    <section id="numbers">
+        <h2 style="text-align:center;">Якщо в числах</h2>
+
+        <section style="display:flex; justify-content:center;">
+            <article>
+                <h3>18</h3>
+                <p>Досвідчених викладачів</p>
+            </article>
+            <article>
+                <h3>65</h3>
+                <p>Навчальних дисциплін</p>
+            </article>
+            <article>
+                <h3>1200+</h3>
+                <p>Талановитих випускників</p>
+            </article>
+            <article>
+                <h3>∞</h3>
+                <p>Унікального досвіду</p>
+            </article>
+        </section>
+    </section>
+
+    <!-- Розділ "Наука та інновації" -->
+    <section id="science" style="display:flex; align-items:center; justify-content:space-between; width:100%; padding:20px 0;">
+        <!-- Ліва частина (зображення) -->
+        <div style="flex:1; text-align:left;">
+            <img src="media/Science_2.png" alt="Наука та інновації" title="Наука та інновації" style="width:50%;">
+        </div>
+
+        <!-- Права частина (заголовок і текст) -->
+        <div style="flex:1; text-align:left; padding-left:20px;">
+            <h2 id="science">Наука та інновації</h2>
+            <p><strong>Від аудиторії — до реального проєкту</strong></p>
+            <p>
+                Наші студенти не просто вивчають теорію — вони беруть участь у реальних
+                проєктах, розробляють ІТ-рішення,
+                створюють стартапи та співпрацюють з компаніями-партнерами. На кафедрі
+                діють наукові гуртки, лабораторії та
+                ініціативи, де кожен може реалізувати себе ще під час навчання.
+                Дослідження, що перетворюються на продукт —
+                саме тут це можливо.
+            </p>
+            <button>Дізнатись більше</button>
+        </div>
+    </section>
+
+    <!-- Розділ "Нам довіряють" -->
+    <section id="trust" style="text-align:center; padding:20px 0;">
+        <h2>Нам довіряють</h2>
+        <div>
+            <img src="media/epam.svg" alt="Компанія 1" title="Компанія 1" style="width:120px; margin:10px;">
+            <img src="media/dataart.svg" alt="Компанія 2" title="Компанія 2" style="width:120px; margin:10px;">
+            <img src="media/gl.svg" alt="Компанія 3" title="Компанія 3" style="width:120px; margin:10px;">
+            <br>
+            <img src="media/nix.svg" alt="Компанія 4" title="Компанія 4" style="width:120px; margin:10px;">
+            <img src="media/sigma.svg" alt="Компанія 5" title="Компанія 5" style="width:120px; margin:10px;">
+        </div>
+    </section>
+
     <h2 id="contact">Контакти</h2>
     <p>61070, Харків, вул. Вадима Манька, 17</p>
     <p>НАУ ім. М.Є.Жуковського "ХАІ"</p>
     <p>Кафедра інформаційно-комунікаційних технологій No504</p>
-    <h2 id="news">Новини</h2>
-    <p><a href="mailto:k504@khai.edu">k504@khai.edu</a></p>
-    <p>
-        <a href="tel:+380995025775">+38 (099) 502-57-75</a>
-    </p>
+
+    <!-- Розділ "Новини" -->
+    <section id="news" style="text-align:center; padding:20px 0;">
+        <h2>Новини</h2>
+        <p>Останні події та досягнення кафедри ІКТ</p>
+        <video src="media/file_example_MP4_480_1_5MG.mp4" autoplay muted loop width="60%" title="Новини кафедри ІКТ">
+        </video>
+    </section>
+
+    <!-- Розділ "Відгуки випускників" -->
+    <section id="reviews" style="text-align:center; padding:20px 0;">
+        <h2>Відгуки випускників</h2>
+        <p>Послухайте, що кажуть наші випускники про навчання на кафедрі ІКТ</p>
+        <audio src="media/file_example_MP3_700KB.mp3" controls title="Відгук випускника">
+        </audio>
+    </section>
+
+
+    <!-- Нижній колонтитул -->
+    <footer style="display:flex; justify-content:space-between; align-items:flex-start; padding:20px">
+
+        <!-- Ліва частина -->
+        <div style="text-align:left;">
+            <p>61070, Харків, вул. Вадима Манька, 17</p>
+            <p>НАУ ім. М.Є.Жуковського "ХАІ"</p>
+            <p>Кафедра інформаційно-комунікаційних технологій No504</p>
+        </div>
+
+        <!-- Середня частина -->
+        <div style="text-align:center;">
+            <img src="media/Logo.svg" alt="Логотип кафедри ІКТ" title="Логотип кафедри ІКТ" style="width:100px;">
+            <p>2025 усі права захищені</p>
+            <!-- Посилання на соцмережі -->
+            <div>
+                <a href="#"><img src="media/telegram.svg" alt="Telegram" title="Telegram" style="width:30px;"></a>
+                <a href="#"><img src="media/viber.svg" alt="Viber" title="Viber" style="width:30px;"></a>
+                <a href="#"><img src="media/fb.svg" alt="Facebook" title="Facebook" style="width:30px;"></a>
+                <a href="#"><img src="media/in.svg" alt="LinkedIn" title="LinkedIn" style="width:30px;"></a>
+                <a href="#"><img src="media/instagram.svg" alt="Instagram" title="Instagram" style="width:30px;"></a>
+            </div>
+        </div>
+
+        <!-- Права частина -->
+        <div style="text-align:right;">
+            <p><a href="tel:+380995025775">+38 (099) 502-57-75</a></p>
+            <p><a href="mailto:k504@khai.edu">k504@khai.edu</a></p>
+        </div>
+
+    </footer>
+
 </body>
 </html>
