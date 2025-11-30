@@ -1,8 +1,378 @@
+/* === Основні налаштування === */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #8E8E8E;
-    color: #FFF;
-    max-width: 1280px;
-    margin: 50px auto;
+    background: #000; /* чорний фон для всієї сторінки */
+    color: #fff; /* білий текст */
+    font-family: Arial, sans-serif; /* шрифт */
+    margin: 0 auto;
+    padding: 0 16px;
+    max-width: 80em; /* обмеження ширини контенту */
+}
+
+/* === Хедер === */
+.header-main {
+    background: #222; /* темний фон для хедера */
+    padding: 20px 0;
+}
+
+.header-inner-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-main img {
+    height: 50px; /* висота логотипу */
+}
+
+.nav-main ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-main a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-toggle-main {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* === Банер === */
+.banner-main {
+    background: #000000;
     padding: 20px;
+}
+
+.banner-inner-main {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.banner-text-main h1 {
+    margin: 0 0 10px 0;
+}
+
+.banner-img-main img {
+    max-width: 300px;
+}
+
+/* === Секції === */
+.section-main {
+    background: #111;
+    padding: 20px;
+    margin: 40px 0;
+}
+
+.section-main h2 {
+    text-align: center;
+}
+
+/* === Таблиці === */
+.table-main table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    background: #1a1a1a;
+}
+
+.table-main th,
+.table-main td {
+    padding: 10px;
+    border: 1px solid #444;
+    text-align: left;
+}
+
+.table-main th {
+    background: #333;
+    color: #f14c4c; /* акцентний колір для заголовків */
+}
+
+/* === Сітка спеціальностей === */
+.specialties-grid-main {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap; /* щоб картки переносилися на маленьких екранах */
+}
+
+.specialty-card-main {
+    background: #1b1b1b;
+    padding: 20px;
+    border: 1px solid #8e8e8e;
+    border-radius: 20px;
+    width: 300px;
+    text-align: center; /* вирівнювання тексту всередині */
+}
+
+/* === Числові показники === */
+.numbers-grid-main {
+    display: flex;
+    gap: 0;
+    justify-content: center;
+}
+
+.num-main {
+    background: #2a2a2a;
+    padding: 10px;
+    text-align: center;
+}
+
+.num-main:not(:last-child) {
+    border-right: 1px solid #ff3a3a;
+}
+
+/* === Карусель / слайдер === */
+.loop-slider {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+/* Новостная карусель */
+.loop-slider.news-carousel .loop-slider-slide {
+    padding: 10px;           /* внутренние отступы */
+    border-radius: 8px;      /* скругление углов */
+    background: #1a1a1a;     /* фон карточки */
+    border: none;             /* убираем серую рамку, чтобы красная была видна */
+}
+
+/* Красная левая граница для всех кроме последней */
+.loop-slider.news-carousel .loop-slider-slide:not(:last-child) {
+    border-left: 1px solid #ff3a3a;
+}
+
+.loop-slider-track {
+    position: relative;
+    min-height: 250px; /* мінімальна висота слайдів */
+}
+
+.loop-slider-slide {
+    display: none;
+    background: #1a1a1a;
+    padding: 20px;
+    border: 1px solid #8e8e8e;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.loop-slider-slide.active {
+    display: block;
+}
+
+/* Кнопки навігації */
+.loop-slider-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.7);
+    border: none;
+    color: white;
+    font-size: 24px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+.loop-slider-control.prev { left: 0; }
+.loop-slider-control.next { right: 0; }
+
+.loop-slider-control:hover {
+    background: rgba(0,0,0,0.9);
+}
+
+/* Індикатори слайдів */
+.loop-slider-indicators {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.loop-slider-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: none;
+    background: #555;
+    cursor: pointer;
+}
+
+.loop-slider-indicators button.active {
+    background: #f14c4c;
+}
+
+.loop-slider img {
+    max-width: 100%;
+    height: auto;
+    max-height: 300px;
+    border-radius: 6px;
+    margin: 10px auto;
+    cursor: pointer;
+}
+
+/* === Логотипи партнерів === */
+.logos-main {
+    text-align: center; /* Центруємо весь контент у секції */
+}
+
+.logos-main .section-title {
+    margin-bottom: 20px; /* Відступ під заголовком */
+}
+
+.logos-container {
+    display: flex;
+    justify-content: center; /* Логотипи по центру */
+    gap: 30px; /* Відстань між логотипами */
+    flex-wrap: wrap; /* Щоб при вузькому екрані логотипи переносились */
+}
+
+/* === Футер / контакти === */
+.contact-footer-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-block-main {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-block-main.left { text-align: left; }
+.footer-block-main.center { text-align: center; }
+.footer-block-main.right { text-align: right; }
+
+.footer-block-main.center .socials-main {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* === Форма зворотного зв’язку === */
+.feedback-container-main {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+.feedback-left-main {
+    flex: 1;
+    min-width: 200px;
+}
+
+.feedback-right-main {
+    flex: 2;
+    min-width: 300px;
+}
+
+#feedback-form-main {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group-main {
+    margin-bottom: 15px;
+}
+
+.form-group-main label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group-main input,
+.form-group-main select,
+.form-group-main textarea {
+    width: 100%;
+    padding: 8px;
+    background: #222;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 4px;
+}
+
+.form-group-main textarea {
+    height: 100px;
+}
+
+.submit-btn-main {
+    background: #f14c4c;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.submit-btn-main:hover {
+    background: #f14c4c;
+}
+
+/* === Секція науки / інновацій === */
+.science-content-main {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.science-img-main img {
+    width: 100%;
+    max-width: 420px;
+}
+
+.science-text-main {
+    flex: 1;
+    text-align: right;
+}
+
+/* === Адаптив === */
+@media (max-width: 768px) {
+    .nav-toggle-main { display: block; }
+
+    .nav-main ul {
+        display: none;
+        position: absolute;
+        top: 60px;
+        right: 10px;
+        background: #222;
+        padding: 10px;
+        flex-direction: column;
+    }
+
+    .nav-main.open ul {
+        display: flex;
+    }
+
+    .banner-inner-main,
+    .specialties-grid-main,
+    .numbers-grid-main,
+    .contact-footer-main,
+    .feedback-container-main,
+    .science-content-main {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .loop-slider-control.prev { left: 5px; }
+    .loop-slider-control.next { right: 5px; }
 }

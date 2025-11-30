@@ -1,19 +1,317 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Homepage | Department of Information and Communication Technologies</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Кафедра</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Вітаємо на сайті кафедри Інформаційних і
-        коммунікаційних технологій ім. О.О.Зеленського!</h1>
-    <p>Це перший тестовий варіант нашого навчального
-        проекту.</p>
-    <img src="images/logo.svg" alt="Логотип кафедри">
-    <script src="js/main.js"></script>
+<header class="header-main">
+    <!-- Хедер -->
+    <div class="header-inner-main">
+        <a class="logo-main" href="/">
+            <img src="images/logo.svg" alt="Логотип кафедри">
+        </a>
+        <nav class="nav-main" id="main-nav">
+            <ul>
+                <li><a href="#specialties">Спеціальності</a></li>
+                <li><a href="#program">Освітня програма</a></li>
+                <li><a href="#numbers">Якщо в числах</a></li>
+                <li><a href="#reviews">Відгуки</a></li>
+                <li><a href="#science">Наука</a></li>
+                <li><a href="#news">Новини</a></li>
+                <li><a href="#contact">Контакти</a></li>
+                <li><a href="#feedback">Зворотний зв'язок</a></li>
+            </ul>
+        </nav>
+        <button class="nav-toggle-main" id="navToggle" aria-label="Меню">☰</button>
+    </div>
+</header>
+
+<main>
+    <!-- Банер -->
+    <section class="banner-main">
+        <div class="banner-inner-main">
+            <div class="banner-text-main">
+                <h1>Створюй майбутнє. Тут і зараз!</h1>
+                <p>Кафедра ІКТ ХАІ — це місце, де ідеї стають реальністю.</p>
+            </div>
+            <div class="banner-img-main">
+                <img src="images/boy 2.png" alt="Студент">
+            </div>
+        </div>
+    </section>
+
+    <!-- Спеціальності -->
+    <section id="specialties" class="section-main specialties-section-main">
+        <h2 class="specialties-title-main" style="text-align:center;">Наші спеціальності</h2>
+
+        <div class="specialties-grid-main">
+            <div class="specialty-card-main">
+                <h3>172 — Електронні комунікації</h3>
+                <p>Підготовка фахівців у галузі комунікацій та радіоелектроніки.</p>
+            </div>
+            <div class="specialty-card-main">
+                <h3>126 — Інформаційні системи та технології</h3>
+                <p>Підготовка фахівців у галузі розробки ПЗ та інформаційних систем.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Програма -->
+    <section id="program" class="section-main program-main">
+        <h2>Освітня програма "Інжиніринг і програмування інфокомунікаційних систем"</h2>
+        <div class="table-main">
+            <table>
+                <thead>
+                <tr>
+                    <th></th>
+                    <th>1 Семестр</th>
+                    <th>Кредити</th>
+                    <th>2 Семестр</th>
+                    <th>Кредити</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td><strong>Українська мова</strong></td>
+                    <td>Українська мова за професійним спрямуванням</td>
+                    <td>3.00</td>
+                    <td>Політологія та права людини</td>
+                    <td>3.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Іноземна мова</strong></td>
+                    <td>Англійська мова</td>
+                    <td>3.00</td>
+                    <td>Англійська мова</td>
+                    <td>3.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Вища математика</strong></td>
+                    <td>Математичний аналіз</td>
+                    <td>5.00</td>
+                    <td>Лінійна алгебра</td>
+                    <td>5.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Програмування</strong></td>
+                    <td>Основи програмування</td>
+                    <td>5.00</td>
+                    <td>Об'єктно-орієнтоване програмування</td>
+                    <td>5.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Фізика</strong></td>
+                    <td>Загальна фізика</td>
+                    <td>4.00</td>
+                    <td>Електрика та магнетизм</td>
+                    <td>5.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Інформатика</strong></td>
+                    <td>Архітектура комп'ютерів</td>
+                    <td>4.50</td>
+                    <td>Операційні системи</td>
+                    <td>4.50</td>
+                </tr>
+                <tr>
+                    <td><strong>Інші дисципліни</strong></td>
+                    <td>Фізичне виховання</td>
+                    <td></td>
+                    <td>Безпека життєдіяльності</td>
+                    <td>3.00</td>
+                </tr>
+                </tbody>
+            </table>
+            <div class="program-description">
+                <h3>Опис дисциплін:</h3>
+                <p>
+                    Перший предмет <b>"Основи інфокомунікацій"</b> розповість про цілі навчання освітньої програми, сучасні тенденції в інфокомунікаціях і інформаційних технологіях, можливості і варіанти вашого розвитку. Як і в усьому ХАІ, студент формує свою власну навчальну траєкторію вже на 1-му курсі за допомогою дисциплін <b>"Іноземна мова"</b>, <b>"Українські студії"</b>, <b>"Гуманітарна або економічна дисципліна за вибором"</b> і <b>"Правова компетентність за вибором"</b>. Вони розвивають у студентів так звані м’які навички (<i>Soft Skills</i>) і полегшують увесь процес навчання.
+                </p>
+                <p>
+                    Фундаментальні курси <b>"Вища математика"</b>, <b>"Дискретна математика"</b>, <b>"Фізика"</b> формують основу для вивчення подальших прикладних курсів. <b>"Основи теорії кіл"</b> почнуть знайомство з електронікою в цілому. Паралельно з розвитком м’яких навичок і формуванням фундаменту для технічної частини, ми посилено викладаємо студентам програмування. У курсі <b>"Основи програмування"</b> вивчається мова програмування <span style="color: #f14c4c;">Python</span>, інтегровані середовища розробки, системи контролю версій, різні бібліотеки й інструменти.
+                </p>
+                <p>
+                    Python панує як мова програмування в даній освітній програмі і практично у всьому навчальному процесі. <b>"Алгоритми і структури даних"</b> також розширюють знання і розвивають навички в програмуванні як розробника мережевих додатків, так і систем обробки даних. <b>"Навчальна практика"</b> присвячується вивченню операційних систем на базі ядра Linux, що є основою для більшості інформаційних технологій.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Числа -->
+    <section id="numbers" class="section-main">
+        <h2>Якщо в числах</h2>
+        <div class="numbers-grid-main">
+            <div class="num-main"><strong class="big-num">18</strong><div class="num-label">Досвідчених викладачів</div></div>
+            <div class="num-main"><strong class="big-num">65</strong><div class="num-label">Навчальних дисциплін</div></div>
+            <div class="num-main"><strong class="big-num">1200+</strong><div class="num-label">Талановитих випускників</div></div>
+            <div class="num-main"><strong class="big-num">∞</strong><div class="num-label">Унікального досвіду</div></div>
+        </div>
+    </section>
+
+    <!-- Відгуки -->
+    <section id="reviews" class="section-main">
+        <h2>Відгуки випускників</h2>
+        <div class="loop-slider" data-interval="5000">
+            <button class="loop-slider-control prev" aria-label="попередній">‹</button>
+            <div class="loop-slider-track">
+                <div class="loop-slider-slide active" data-index="0">
+                    <img src="images/feedback-3.png" alt="Макс" class="review-avatar">
+                    <p><strong>Макс:</strong> Круто! Навчання реально цікаве та корисне 👍</p>
+                </div>
+                <div class="loop-slider-slide" data-index="1">
+                    <img src="images/feedback-2.png" alt="Макс" class="review-avatar">
+                    <p><strong>Софія:</strong> Фанат кафедри! Тепер програмування – моє хобі 😎</p>
+                </div>
+                <div class="loop-slider-slide" data-index="2">
+                    <img src="images/feedback-1.png" alt="Макс" class="review-avatar">
+                    <p><strong>Даня:</strong> Після цього курсу реально хочеться створювати свої проєкти 🚀</p>
+                </div>
+            </div>
+            <button class="loop-slider-control next" aria-label="наступний">›</button>
+            <div class="loop-slider-indicators"></div>
+        </div>
+    </section>
+
+    <!-- Наука -->
+    <section id="science" class="section-main science-section-main">
+        <h2 class="science-title-main" style="text-align:center;">Наука та інновації</h2>
+
+        <div class="science-content-main">
+            <div class="science-img-main">
+                <img src="media/Science_2.png" alt="Наука та інновації" title="Наука та інновації">
+            </div>
+            <div class="science-text-main">
+                <p><strong>Від аудиторії — до реального проєкту</strong></p>
+                <p>
+                    Наші студенти не просто вивчають теорію — вони беруть участь у реальних
+                    проєктах, розробляють ІТ-рішення,
+                    створюють стартапи та співпрацюють з компаніями-партнерами. На кафедрі
+                    діють наукові гуртки, лабораторії та
+                    ініціативи, де кожен може реалізувати себе ще під час навчання.
+                    Дослідження, що перетворюються на продукт —
+                    саме тут це можливо.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Логотипи -->
+    <section class="section-main logos-main">
+        <h2 class="section-title">Нам довіряють</h2>
+        <div class="logos-container">
+            <img src="images/nix.svg" alt="NIX">
+            <img src="images/gl.svg" alt="GlobalLogic">
+            <img src="images/epam.svg" alt="EPAM">
+            <img src="images/sigma.svg" alt="Sigma">
+        </div>
+    </section>
+
+    <!-- Новини -->
+    <section id="news" class="section-main">
+        <h2>Новини</h2>
+        <div class="loop-slider" data-interval="6000">
+            <button class="loop-slider-control prev" aria-label="попередній">‹</button>
+            <div class="loop-slider-track">
+                <article class="loop-slider-slide" data-index="0">
+                    <h3>Кафедра ІКТ представила власну цифрову навчальну еко-систему</h3>
+                    <img src="images/image (1).png" alt="Новина 1">
+                    <p>Кафедра інформаційно-комунікаційних технологій №504 презентує власну цифрову навчальну еко-систему, що поєднує всі освітні інструменти студентів у єдиному середовищі.</p>
+                </article>
+                <article class="loop-slider-slide" data-index="1">
+                    <h3>Наш студент розробив систему аналізу та дешифрування радіосигналів</h3>
+                    <img src="images/image (2).png" alt="Новина 2">
+                    <p>Студент кафедри інформаційно-комунікаційних технологій №504 створив унікальну систему аналізу та дешифрування радіосигналів.</p>
+                </article>
+                <article class="loop-slider-slide" data-index="2">
+                    <h3>Відкрито нову лабораторію реальних пристроїв для студентів ІКТ</h3>
+                    <img src="images/image.png" alt="Новина 3">
+                    <p>На кафедрі інформаційно-комунікаційних технологій №504 відкрито нову лабораторію апаратних засобів, де студенти можуть працювати з реальними пристроями та сучасним обладнанням, яке використовується у телекомунікаційній та ІТ-галузі.</p>
+                </article>
+
+                <article class="loop-slider-slide" data-index="3">
+                    <h3>Студенти досліджують, як працює штучний інтелект — новий інтерактивний модуль у ХАІ</h3>
+                    <img src="images/image 4.png" alt="Новина 4" id="news4-img">
+                    <p>У навчальному корпусі з’явився новий інтерактивний навчальний модуль зі штучного інтелекту, де студенти можуть побачити, як працюють нейронні зв’язки та як комп'ютер «вчиться» розпізнавати інформацію.</p>
+                    <audio id="news4-audio" src="images/file_example_MP3_700KB.mp3"></audio>
+                </article>
+
+            </div>
+            <button class="loop-slider-control next" aria-label="наступний">›</button>
+            <div class="loop-slider-indicators"></div>
+        </div>
+    </section>
+
+    <!-- Форма зворотного зв’язку -->
+    <section id="feedback" class="section-main feedback-container-main">
+        <div class="feedback-container-main">
+            <div class="feedback-left-main">
+                <img src="media/hand-door.png" alt="Feedback Illustration" style="max-width:100%; border-radius:10px;">
+            </div>
+            <div class="feedback-right-main">
+                <h2>Зворотний зв'язок для абітурієнтів</h2>
+                <form id="feedback-form-main">
+                    <div class="form-group-main">
+                        <label for="name">ПІБ</label>
+                        <input type="text" id="name" name="name" required placeholder="Введіть ваше повне ім'я">
+                    </div>
+                    <div class="form-group-main">
+                        <label for="email">Ваш Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Введіть ваш email">
+                    </div>
+                    <div class="form-group-main">
+                        <label for="phone">Ваш телефон</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Введіть ваш телефон">
+                    </div>
+                    <div class="form-group-main">
+                        <label for="specialty">Бажаю вступити на спеціальність</label>
+                        <select id="specialty" name="specialty">
+                            <option value="">Обрати спеціальність</option>
+                            <option value="172">172 - Електронні комунікації</option>
+                            <option value="126">126 - Інформаційні системи та технології</option>
+                        </select>
+                    </div>
+                    <div class="form-group-main">
+                        <label for="message">Залишились додаткові питання?</label>
+                        <textarea id="message" name="message" required placeholder="Ви можете уточнити всі моменти які вас цікавлять!" rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn-main">Надіслати заявку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <section id="contact" class="section-main contact-footer-main">
+        <div class="footer-block-main left">
+            <p>61070, Харків, вул. Вадима Манька, 17</p>
+            <p>НАУ ім. М.Є.Жуковського "ХАІ"</p>
+            <p>Кафедра інформаційно-комунікаційних технологій No504</p>
+        </div>
+        <div class="footer-block-main center">
+            <img src="media/Logo.svg" alt="Логотип кафедри ІКТ" title="Логотип кафедри ІКТ" style="width:100px;">
+            <p>2025 усі права захищені</p>
+            <div class="socials-main">
+                <a href="#"><img src="media/telegram.svg" alt="Telegram" style="width:30px;"></a>
+                <a href="#"><img src="media/viber.svg" alt="Viber" style="width:30px;"></a>
+                <a href="#"><img src="media/fb.svg" alt="Facebook" style="width:30px;"></a>
+                <a href="#"><img src="media/in.svg" alt="LinkedIn" style="width:30px;"></a>
+                <a href="#"><img src="media/instagram.svg" alt="Instagram" style="width:30px;"></a>
+            </div>
+        </div>
+        <div class="footer-block-main right">
+            <p><a href="tel:+380995025775">+38 (099) 502-57-75</a></p>
+            <p><a href="mailto:k504@khai.edu">k504@khai.edu</a></p>
+        </div>
+    </section>
+</footer>
+
+<script src="js/main.js"></script>
 </body>
 </html>
